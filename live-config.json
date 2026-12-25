@@ -103,7 +103,7 @@
     "avatarLevel": 5,
     "showMassSpeed": false,
     "liveConfigUrl": "https://raw.githubusercontent.com/sevik1978/EchoDot-config/main/live-config.json",
-    "liveConfigRepoPath": "C:\\Users\\SEVA\\Мои игры\\EchoDot-config",
+    "liveConfigRepoPath": "",
     "glowShowRing": false,
     "glowDiameterBase": 4.0,
     "glowDiameterPerSqrt": 0.800000011920929,

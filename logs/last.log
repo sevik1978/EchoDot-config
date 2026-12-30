@@ -30,3 +30,8 @@
 [11:51:25] Log: [EchoDot] Сеть: хост, игроков в сети: 1, комната: GKWBDT
 [11:51:25] Log: [TD] match start mode=1 style=2
 [11:51:41] Log: [TD] fps avg=24 min=1 max=30 frames=717
+[11:51:58] Log: [EchoDot] Лог выгружен: https://api.github.com/repos/sevik1978/EchoDot-config/contents/logs/google_sdk_gphone64_x86_64_56d1d688.log
+[11:51:58] Log: [TD] match end: DIED
+[11:51:59] Log: [EchoDot] Лог выгружен: https://api.github.com/repos/sevik1978/EchoDot-config/contents/logs/last.log
+[11:52:11] Log: [TD] fps avg=26 min=7 max=30 frames=784
+[11:52:42] Log: [TD] fps avg=28 min=20 max=30 frames=847

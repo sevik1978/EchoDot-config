@@ -53,3 +53,1118 @@
 [09:48:32] Log: [EchoDot] Инвентарь: щиты 0, бомбы 0, ракеты 0, резинки 0, динамит 0
 [09:48:35] Log: [EchoDot] Сеть: хост, игроков в сети: 1, комната: RFJNBK
 [09:48:35] Log: [TD] match start mode=1 style=2
+[09:48:39] Log: [EchoDot] Лог выгружен: https://api.github.com/repos/sevik1978/EchoDot-config/contents/logs/google_sdk_gphone64_x86_64_56d1d688.log
+[09:48:40] Log: [EchoDot] Лог выгружен: https://api.github.com/repos/sevik1978/EchoDot-config/contents/logs/last.log
+[09:48:44] Exception: OverflowException: Given message size (1270 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:48:46] Exception: OverflowException: Given message size (1270 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:48:47] Exception: OverflowException: Given message size (1287 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:48:47] Log: [TD] fps avg=6 min=0 max=20 frames=167
+[09:48:47] Exception: OverflowException: Given message size (1304 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:48:47] Exception: OverflowException: Given message size (1304 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:48:48] Exception: OverflowException: Given message size (1304 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:48:48] Exception: OverflowException: Given message size (1304 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:48:48] Exception: OverflowException: Given message size (1321 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:48:48] Exception: OverflowException: Given message size (1338 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:48:48] Exception: OverflowException: Given message size (1338 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:48:49] Exception: OverflowException: Given message size (1338 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:48:49] Exception: OverflowException: Given message size (1423 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:48:49] Exception: OverflowException: Given message size (1423 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:48:50] Exception: OverflowException: Given message size (1423 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:48:50] Exception: OverflowException: Given message size (1423 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:48:50] Exception: OverflowException: Given message size (1423 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:48:50] Exception: OverflowException: Given message size (1423 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:48:50] Exception: OverflowException: Given message size (1457 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:48:51] Exception: OverflowException: Given message size (1508 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:48:51] Exception: OverflowException: Given message size (1746 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:48:51] Exception: OverflowException: Given message size (1763 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:48:51] Exception: OverflowException: Given message size (1763 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:48:52] Exception: OverflowException: Given message size (1763 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:48:52] Exception: OverflowException: Given message size (1763 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:48:52] Exception: OverflowException: Given message size (1763 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:48:53] Exception: OverflowException: Given message size (1848 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:48:53] Exception: OverflowException: Given message size (1933 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:48:53] Exception: OverflowException: Given message size (1933 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:48:53] Exception: OverflowException: Given message size (2035 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:48:54] Exception: OverflowException: Given message size (2137 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:48:54] Exception: OverflowException: Given message size (2222 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:48:54] Exception: OverflowException: Given message size (2222 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:48:55] Exception: OverflowException: Given message size (2222 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:48:55] Exception: OverflowException: Given message size (2205 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:48:55] Exception: OverflowException: Given message size (2222 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:48:55] Exception: OverflowException: Given message size (2205 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:48:55] Log: [TD] pickup Teleport by Владислав r=0,68
+[09:48:56] Exception: OverflowException: Given message size (2171 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:48:56] Exception: OverflowException: Given message size (2188 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:48:56] Exception: OverflowException: Given message size (2188 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:48:56] Exception: OverflowException: Given message size (2188 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:48:56] Exception: OverflowException: Given message size (2171 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:48:57] Exception: OverflowException: Given message size (2171 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:48:57] Exception: OverflowException: Given message size (2205 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:48:57] Exception: OverflowException: Given message size (2205 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:48:57] Exception: OverflowException: Given message size (2205 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:48:58] Exception: OverflowException: Given message size (2205 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:48:58] Exception: OverflowException: Given message size (2222 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:48:58] Exception: OverflowException: Given message size (2188 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:48:58] Exception: OverflowException: Given message size (2205 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:48:58] Exception: OverflowException: Given message size (2239 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:48:59] Exception: OverflowException: Given message size (2239 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:48:59] Exception: OverflowException: Given message size (2341 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:48:59] Exception: OverflowException: Given message size (2307 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:00] Exception: OverflowException: Given message size (2307 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:00] Exception: OverflowException: Given message size (2324 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:01] Exception: OverflowException: Given message size (2494 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:01] Exception: OverflowException: Given message size (2494 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:01] Exception: OverflowException: Given message size (2494 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:02] Exception: OverflowException: Given message size (2494 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:02] Exception: OverflowException: Given message size (2630 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:03] Exception: OverflowException: Given message size (2630 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:03] Exception: OverflowException: Given message size (2596 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:03] Exception: OverflowException: Given message size (2613 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:03] Exception: OverflowException: Given message size (2613 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:04] Exception: OverflowException: Given message size (2596 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:04] Exception: OverflowException: Given message size (2613 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:04] Exception: OverflowException: Given message size (2698 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:05] Exception: OverflowException: Given message size (2698 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:05] Exception: OverflowException: Given message size (2698 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:05] Exception: OverflowException: Given message size (2749 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:06] Exception: OverflowException: Given message size (2817 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:06] Exception: OverflowException: Given message size (2817 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:06] Exception: OverflowException: Given message size (2868 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:07] Exception: OverflowException: Given message size (2885 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:07] Exception: OverflowException: Given message size (2885 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:07] Exception: OverflowException: Given message size (2970 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:07] Exception: OverflowException: Given message size (3004 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:07] Exception: OverflowException: Given message size (3004 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:08] Exception: OverflowException: Given message size (3021 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:08] Exception: OverflowException: Given message size (2987 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:08] Exception: OverflowException: Given message size (2987 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:09] Exception: OverflowException: Given message size (3004 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:09] Exception: OverflowException: Given message size (3004 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:09] Exception: OverflowException: Given message size (3004 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:09] Exception: OverflowException: Given message size (3089 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:10] Exception: OverflowException: Given message size (3089 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:10] Exception: OverflowException: Given message size (3106 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:10] Exception: OverflowException: Given message size (3089 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:10] Exception: OverflowException: Given message size (3106 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:11] Exception: OverflowException: Given message size (3123 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:11] Exception: OverflowException: Given message size (3123 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:11] Exception: OverflowException: Given message size (3123 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:11] Exception: OverflowException: Given message size (3140 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:11] Exception: OverflowException: Given message size (3140 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:12] Exception: OverflowException: Given message size (3191 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:12] Exception: OverflowException: Given message size (3259 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:12] Exception: OverflowException: Given message size (3276 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:12] Exception: OverflowException: Given message size (3259 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:13] Exception: OverflowException: Given message size (3293 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:13] Exception: OverflowException: Given message size (3378 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:13] Exception: OverflowException: Given message size (3327 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:13] Exception: OverflowException: Given message size (3310 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:14] Exception: OverflowException: Given message size (3344 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:14] Exception: OverflowException: Given message size (3310 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:14] Exception: OverflowException: Given message size (3276 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:14] Exception: OverflowException: Given message size (3293 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:14] Exception: OverflowException: Given message size (3344 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:15] Exception: OverflowException: Given message size (3327 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:15] Exception: OverflowException: Given message size (3344 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:15] Exception: OverflowException: Given message size (3344 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:15] Exception: OverflowException: Given message size (3361 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:15] Exception: OverflowException: Given message size (3344 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:16] Exception: OverflowException: Given message size (3344 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:16] Exception: OverflowException: Given message size (3327 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:16] Exception: OverflowException: Given message size (3344 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:16] Exception: OverflowException: Given message size (3344 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:16] Exception: OverflowException: Given message size (3344 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:17] Exception: OverflowException: Given message size (3378 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:17] Exception: OverflowException: Given message size (3378 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:17] Exception: OverflowException: Given message size (3378 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:17] Log: [TD] fps avg=5 min=1 max=20 frames=160
+[09:49:17] Exception: OverflowException: Given message size (3378 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:17] Exception: OverflowException: Given message size (3378 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:18] Exception: OverflowException: Given message size (3378 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:18] Exception: OverflowException: Given message size (3378 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:18] Exception: OverflowException: Given message size (3446 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:18] Exception: OverflowException: Given message size (3514 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:19] Exception: OverflowException: Given message size (3565 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:19] Exception: OverflowException: Given message size (3616 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:19] Exception: OverflowException: Given message size (3599 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:20] Exception: OverflowException: Given message size (3667 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:20] Exception: OverflowException: Given message size (3667 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:20] Exception: OverflowException: Given message size (3667 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:20] Exception: OverflowException: Given message size (3650 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:20] Exception: OverflowException: Given message size (3616 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:20] Exception: OverflowException: Given message size (3633 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:21] Exception: OverflowException: Given message size (3616 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:21] Exception: OverflowException: Given message size (3667 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:21] Exception: OverflowException: Given message size (3633 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:21] Exception: OverflowException: Given message size (3650 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:22] Exception: OverflowException: Given message size (3667 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:22] Exception: OverflowException: Given message size (3633 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:22] Exception: OverflowException: Given message size (3633 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:22] Exception: OverflowException: Given message size (3599 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:22] Exception: OverflowException: Given message size (3582 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:23] Exception: OverflowException: Given message size (3684 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:23] Exception: OverflowException: Given message size (3684 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:23] Exception: OverflowException: Given message size (3735 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:23] Exception: OverflowException: Given message size (3786 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:23] Exception: OverflowException: Given message size (3803 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:24] Exception: OverflowException: Given message size (3769 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:24] Exception: OverflowException: Given message size (3769 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:24] Exception: OverflowException: Given message size (3752 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:24] Exception: OverflowException: Given message size (3752 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:24] Exception: OverflowException: Given message size (3752 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:25] Exception: OverflowException: Given message size (3752 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:25] Exception: OverflowException: Given message size (3769 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:25] Exception: OverflowException: Given message size (3752 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:25] Exception: OverflowException: Given message size (3752 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:25] Exception: OverflowException: Given message size (3820 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:26] Exception: OverflowException: Given message size (3820 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:26] Exception: OverflowException: Given message size (3820 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:26] Exception: OverflowException: Given message size (3803 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:26] Exception: OverflowException: Given message size (3786 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:26] Exception: OverflowException: Given message size (3786 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:26] Exception: OverflowException: Given message size (3769 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:27] Exception: OverflowException: Given message size (3786 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:27] Exception: OverflowException: Given message size (3769 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:27] Exception: OverflowException: Given message size (3735 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:27] Exception: OverflowException: Given message size (3735 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:28] Exception: OverflowException: Given message size (3735 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:28] Exception: OverflowException: Given message size (3735 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:28] Exception: OverflowException: Given message size (3718 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:28] Exception: OverflowException: Given message size (3718 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:28] Exception: OverflowException: Given message size (3718 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:29] Exception: OverflowException: Given message size (3718 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:29] Exception: OverflowException: Given message size (3803 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:29] Exception: OverflowException: Given message size (3820 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:29] Exception: OverflowException: Given message size (3888 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:29] Exception: OverflowException: Given message size (3905 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:30] Exception: OverflowException: Given message size (3922 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:30] Exception: OverflowException: Given message size (4007 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:30] Exception: OverflowException: Given message size (4024 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:30] Exception: OverflowException: Given message size (4007 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:30] Exception: OverflowException: Given message size (4058 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:31] Exception: OverflowException: Given message size (4041 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:31] Exception: OverflowException: Given message size (4109 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:31] Exception: OverflowException: Given message size (4075 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:31] Exception: OverflowException: Given message size (4075 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:31] Exception: OverflowException: Given message size (4075 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:32] Exception: OverflowException: Given message size (4075 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:32] Exception: OverflowException: Given message size (4143 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:32] Exception: OverflowException: Given message size (4109 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:32] Exception: OverflowException: Given message size (4126 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:32] Exception: OverflowException: Given message size (4126 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:33] Exception: OverflowException: Given message size (4194 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:33] Exception: OverflowException: Given message size (4279 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:33] Exception: OverflowException: Given message size (4245 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:34] Exception: OverflowException: Given message size (4330 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:34] Exception: OverflowException: Given message size (4313 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:34] Exception: OverflowException: Given message size (4296 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:34] Exception: OverflowException: Given message size (4245 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:34] Exception: OverflowException: Given message size (4245 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:35] Exception: OverflowException: Given message size (4245 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:35] Exception: OverflowException: Given message size (4245 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:35] Exception: OverflowException: Given message size (4262 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:35] Exception: OverflowException: Given message size (4279 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:36] Exception: OverflowException: Given message size (4262 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:36] Exception: OverflowException: Given message size (4245 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:36] Exception: OverflowException: Given message size (4228 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:36] Exception: OverflowException: Given message size (4296 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:37] Exception: OverflowException: Given message size (4279 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:37] Exception: OverflowException: Given message size (4279 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:37] Exception: OverflowException: Given message size (4245 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:38] Exception: OverflowException: Given message size (4245 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:38] Exception: OverflowException: Given message size (4245 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:39] Exception: OverflowException: Given message size (4330 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:39] Exception: OverflowException: Given message size (4330 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:39] Exception: OverflowException: Given message size (4330 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:39] Exception: OverflowException: Given message size (4279 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:40] Exception: OverflowException: Given message size (4296 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:40] Exception: OverflowException: Given message size (4296 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+
+[09:49:40] Exception: OverflowException: Given message size (4262 bytes) is greater than the maximum allowed for the selected delivery method (1264 bytes). Try using ReliableFragmentedSequenced delivery method instead.
+Unity.Netcode.CustomMessagingManager.ValidateMessageSize (Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery, System.Boolean isNamed) (at <00000000000000000000000000000000>:0)
+Unity.Netcode.CustomMessagingManager.SendNamedMessage (System.String messageName, System.Collections.Generic.IReadOnlyList`1[T] clientIds, Unity.Netcode.FastBufferWriter messageStream, Unity.Netcode.NetworkDelivery networkDelivery) (at <00000000000000000000000000000000>:0)
+EchoDot.Networking.NetworkWorldSync.SendSnapshot () (at <00000000000000000000000000000000>:0)
+

@@ -4,3 +4,13 @@
 [09:39:28] Log: [EchoDot] Живой конфиг загружен с сервера.
 [09:41:24] Log: [TD] fps avg=0 min=0 max=30 frames=16
 [09:41:26] Log: [EchoDot] Лог выгружен: https://api.github.com/repos/sevik1978/EchoDot-config/contents/logs/google_sdk_gphone64_x86_64_56d1d688.log
+[09:41:28] Log: [EchoDot] Лог выгружен: https://api.github.com/repos/sevik1978/EchoDot-config/contents/logs/last.log
+[09:41:54] Log: [TD] fps avg=27 min=8 max=30 frames=800
+[09:41:58] Log: [EchoDot] Инвентарь: щиты 0, бомбы 0, ракеты 0, резинки 0, динамит 0
+[09:42:00] Log: [EchoDot] Сеть не активна — играем локально.
+[09:42:00] Log: [TD] match start mode=1 style=0
+[09:42:24] Log: [TD] fps avg=24 min=1 max=30 frames=718
+[09:42:24] Log: [TD] pickup Bomb by Ульяна r=1,17
+[09:42:25] Log: [EchoDot] Карусель: щиты 0, бомбы 0, ракеты 0, резинки 0, динамит 0 -> иконок 0
+[09:42:28] Log: [EchoDot] Карусель: щиты 0, бомбы 0, ракеты 0, резинки 0, динамит 0 -> иконок 0
+[09:42:30] Log: [EchoDot] Лог выгружен: https://api.github.com/repos/sevik1978/EchoDot-config/contents/logs/google_sdk_gphone64_x86_64_56d1d688.log

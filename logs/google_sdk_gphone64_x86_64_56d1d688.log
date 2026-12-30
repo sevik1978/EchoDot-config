@@ -9,3 +9,7 @@
 [12:59:35] Log: [TD] match start mode=1 style=0
 [12:59:35] Log: [TD] fps avg=20 min=0 max=30 frames=589
 [13:00:05] Log: [TD] fps avg=27 min=5 max=30 frames=821
+[13:00:22] Log: [EchoDot] Лог выгружен: https://api.github.com/repos/sevik1978/EchoDot-config/contents/logs/google_sdk_gphone64_x86_64_56d1d688.log
+[13:00:23] Log: [EchoDot] Лог выгружен: https://api.github.com/repos/sevik1978/EchoDot-config/contents/logs/last.log
+[13:00:35] Log: [TD] fps avg=29 min=9 max=30 frames=857
+[13:01:05] Log: [TD] fps avg=28 min=12 max=30 frames=850

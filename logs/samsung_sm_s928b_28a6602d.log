@@ -35,3 +35,19 @@
 [10:59:42] Log: [EchoDot] Живой конфиг: URL = https://raw.githubusercontent.com/sevik1978/EchoDot-config/main/live-config.json
 [10:59:42] Log: [EchoDot] ui es=EventSystem modules=1 module=StandaloneInputModule enabled=yes actions=? mouse=no touch=no raycasters=EchoDotCanvas,
 [10:59:42] Log: [EchoDot] Живой конфиг загружен с сервера.
+[10:59:52] Log: [EchoDot] Лог выгружен: https://api.github.com/repos/sevik1978/EchoDot-config/contents/logs/samsung_sm_s928b_28a6602d.log
+[10:59:53] Log: [EchoDot] Инвентарь: щиты 0, бомбы 0, ракеты 0, резинки 0, динамит 0, глаза 0
+[10:59:53] Log: [EchoDot] Сеть не активна — играем локально.
+[10:59:53] Log: [TD] match start mode=1 style=0
+[10:59:53] Log: [EchoDot] Лог выгружен: https://api.github.com/repos/sevik1978/EchoDot-config/contents/logs/last.log
+[11:00:01] Log: [TD] rocket equip
+[11:00:09] Log: [TD] fps avg=28 min=0 max=31 frames=828
+[11:00:21] Log: [EchoDot] Карусель: щиты 0, бомбы 0, ракеты 0, резинки 0, динамит 0 -> иконок 0
+[11:00:25] Log: [EchoDot] Карусель: щиты 0, бомбы 0, ракеты 0, резинки 0, динамит 0 -> иконок 0
+[11:00:31] Log: [EchoDot] Карусель: щиты 0, бомбы 0, ракеты 0, резинки 0, динамит 0 -> иконок 0
+[11:00:36] Log: [EchoDot] Карусель: щиты 0, бомбы 0, ракеты 0, резинки 0, динамит 0 -> иконок 0
+[11:00:38] Log: [EchoDot] Карусель: щиты 0, бомбы 0, ракеты 0, резинки 0, динамит 0 -> иконок 0
+[11:00:39] Log: [TD] fps avg=30 min=30 max=30 frames=902
+[11:00:40] Log: [EchoDot] Карусель: щиты 0, бомбы 0, ракеты 0, резинки 0, динамит 0 -> иконок 0
+[11:00:48] Log: [EchoDot] Карусель: щиты 0, бомбы 0, ракеты 0, резинки 0, динамит 0 -> иконок 0
+[11:00:49] Log: [EchoDot] Карусель: щиты 0, бомбы 0, ракеты 0, резинки 0, динамит 0 -> иконок 0

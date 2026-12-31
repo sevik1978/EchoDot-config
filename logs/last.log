@@ -24,3 +24,14 @@
 [10:58:26] Log: [EchoDot] Живой конфиг: URL = https://raw.githubusercontent.com/sevik1978/EchoDot-config/main/live-config.json
 [10:58:26] Log: [EchoDot] ui es=EventSystem modules=1 module=StandaloneInputModule enabled=yes actions=? mouse=no touch=no raycasters=EchoDotCanvas,
 [10:58:26] Log: [EchoDot] Живой конфиг загружен с сервера.
+[10:58:36] Log: [EchoDot] Лог выгружен: https://api.github.com/repos/sevik1978/EchoDot-config/contents/logs/samsung_sm_s928b_28a6602d.log
+[10:58:37] Log: [EchoDot] Лог выгружен: https://api.github.com/repos/sevik1978/EchoDot-config/contents/logs/last.log
+[10:58:38] Log: [EchoDot] Инвентарь: щиты 0, бомбы 0, ракеты 0, резинки 0, динамит 0, глаза 0
+[10:58:38] Log: [EchoDot] Сеть не активна — играем локально.
+[10:58:38] Log: [TD] match start mode=1 style=0
+[10:58:53] Log: [TD] fps avg=28 min=0 max=31 frames=828
+=== EchoDot 1.0.3 | samsung SM-S928B | Android OS 17 / API-37 (CP2A.260605.016/S928BXXS6EZL1) | Unity 6000.7.1f1 ===
+[10:59:41] Log: [EchoDot] Лог-файл: /data/user/0/com.EchoDotStudio.EchoDot/files/echodot.log
+[10:59:42] Log: [EchoDot] Живой конфиг: URL = https://raw.githubusercontent.com/sevik1978/EchoDot-config/main/live-config.json
+[10:59:42] Log: [EchoDot] ui es=EventSystem modules=1 module=StandaloneInputModule enabled=yes actions=? mouse=no touch=no raycasters=EchoDotCanvas,
+[10:59:42] Log: [EchoDot] Живой конфиг загружен с сервера.

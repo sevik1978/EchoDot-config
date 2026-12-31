@@ -198,7 +198,7 @@
     "tableRows": 10,
     "tableOffsetX": 16.0,
     "tableOffsetY": 16.0,
-    "joystickRadius": 200.0,
+    "joystickRadius": 300.0,
     "joystickDeadZone": 0.07999999821186066,
     "radarButtonSize": 210.0,
     "radarButtonOffsetX": 150.0,

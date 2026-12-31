@@ -15,3 +15,12 @@
 [10:56:37] Log: [TD] match start mode=1 style=0
 [10:56:52] Log: [TD] rocket equip
 [10:57:06] Log: [TD] fps avg=30 min=30 max=30 frames=902
+[10:57:25] Log: [EchoDot] Лог выгружен: https://api.github.com/repos/sevik1978/EchoDot-config/contents/logs/samsung_sm_s928b_28a6602d.log
+[10:57:27] Log: [EchoDot] Лог выгружен: https://api.github.com/repos/sevik1978/EchoDot-config/contents/logs/last.log
+[10:57:37] Log: [TD] fps avg=30 min=30 max=30 frames=902
+[10:58:10] Log: [TD] fps avg=5 min=0 max=100014 frames=173
+=== EchoDot 1.0.3 | samsung SM-S928B | Android OS 17 / API-37 (CP2A.260605.016/S928BXXS6EZL1) | Unity 6000.7.1f1 ===
+[10:58:25] Log: [EchoDot] Лог-файл: /data/user/0/com.EchoDotStudio.EchoDot/files/echodot.log
+[10:58:26] Log: [EchoDot] Живой конфиг: URL = https://raw.githubusercontent.com/sevik1978/EchoDot-config/main/live-config.json
+[10:58:26] Log: [EchoDot] ui es=EventSystem modules=1 module=StandaloneInputModule enabled=yes actions=? mouse=no touch=no raycasters=EchoDotCanvas,
+[10:58:26] Log: [EchoDot] Живой конфиг загружен с сервера.

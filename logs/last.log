@@ -151,3 +151,33 @@
 [11:04:58] Log: [TD] rocket equip
 [11:05:09] Log: [TD] pickup Teleport by (local) r=2,58
 [11:05:10] Log: [TD] fps avg=30 min=30 max=30 frames=902
+[11:05:11] Log: [EchoDot] Лог выгружен: https://api.github.com/repos/sevik1978/EchoDot-config/contents/logs/samsung_sm_s928b_28a6602d.log
+[11:05:12] Log: [EchoDot] Лог выгружен: https://api.github.com/repos/sevik1978/EchoDot-config/contents/logs/last.log
+[11:05:15] Log: [TD] rocket launch
+[11:05:18] Log: [TD] rocket equip
+[11:05:18] Log: [TD] rocket launch
+[11:05:18] Log: [TD] bomb detonate pos=(-164.97, 0.50, 53.81)
+[11:05:19] Log: [TD] bomb detonate pos=(-162.09, 0.50, 49.11)
+[11:05:19] Log: [TD] bomb detonate pos=(-169.43, 0.50, 57.74)
+[11:05:19] Log: [TD] bomb detonate pos=(-175.60, 0.50, 58.77)
+[11:05:29] Log: [TD] rocket equip
+[11:05:30] Log: [EchoDot] Карусель: щиты 0, бомбы 0, ракеты 1, резинки 0, динамит 1 -> иконок 2
+[11:05:40] Log: [TD] fps avg=30 min=29 max=30 frames=902
+[11:05:43] Log: [EchoDot] Инвентарь: щиты 0, бомбы 0, ракеты 1, резинки 0, динамит 0, глаза 0
+[11:05:43] Log: [TD] use dynamite (local) r=2,70
+[11:05:46] Log: [TD] dynamite detonate pos=(-121.43, 0.50, 65.34) radius=7,5
+[11:05:51] Log: [TD] rocket launch
+[11:05:53] Log: [TD] bomb detonate pos=(-161.86, 0.50, 110.81)
+[11:05:53] Log: [TD] rocket equip
+[11:05:53] Log: [TD] rocket launch
+[11:05:53] Log: [TD] bomb detonate pos=(-124.94, 0.50, 79.04)
+[11:05:54] Log: [TD] bomb detonate pos=(-126.97, 0.50, 77.30)
+[11:05:57] Log: [TD] rocket equip
+[11:05:57] Log: [TD] rocket launch
+[11:05:57] Log: [TD] bomb detonate pos=(-98.28, 0.50, 73.83)
+[11:05:57] Log: [TD] bomb detonate pos=(-96.54, 0.50, 78.45)
+[11:05:58] Log: [TD] bomb detonate pos=(-101.94, 0.50, 81.48)
+[11:06:00] Log: [TD] rocket equip
+[11:06:09] Log: [TD] pickup RocketPickup by (local) r=2,81
+[11:06:09] Log: [EchoDot] Инвентарь: щиты 0, бомбы 0, ракеты 2, резинки 0, динамит 0, глаза 0
+[11:06:10] Log: [TD] fps avg=30 min=30 max=30 frames=902

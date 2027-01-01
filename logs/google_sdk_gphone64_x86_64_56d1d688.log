@@ -9,3 +9,7 @@
 [19:06:38] Log: [EchoDot] Сеть не активна — играем локально.
 [19:06:38] Log: [TD] match start mode=1 style=0
 [19:07:07] Log: [TD] fps avg=27 min=3 max=60 frames=823
+[19:07:28] Log: [EchoDot] Лог выгружен: https://api.github.com/repos/sevik1978/EchoDot-config/contents/logs/google_sdk_gphone64_x86_64_56d1d688.log
+[19:07:29] Log: [EchoDot] Лог выгружен: https://api.github.com/repos/sevik1978/EchoDot-config/contents/logs/last.log
+[19:07:37] Log: [TD] fps avg=29 min=10 max=60 frames=856
+[19:08:07] Log: [TD] fps avg=25 min=10 max=60 frames=765

@@ -3,3 +3,18 @@
 [22:26:17] Log: [EchoDot] ui cfg: joystickRadius=150 fireButtonSize=170 radarButtonSize=210 save: joystick=1 ping=1 item=1 canvas=(1080.00, 1920.00) screen=2340x1080 dpi=420
 [22:26:17] Log: [EchoDot] Живой конфиг: URL = https://raw.githubusercontent.com/sevik1978/EchoDot-config/main/live-config.json
 [22:26:18] Log: [EchoDot] Живой конфиг загружен с сервера.
+[22:26:27] Log: [EchoDot] Лог выгружен: https://api.github.com/repos/sevik1978/EchoDot-config/contents/logs/samsung_sm_s928b_28a6602d.log
+[22:26:27] Log: [EchoDot] Инвентарь: щиты 0, мины 0, ракеты 0, резинки 0, динамит 0, глаза 0
+[22:26:27] Log: [EchoDot] Сеть не активна — играем локально.
+[22:26:27] Log: [TD] match start mode=1 style=0
+[22:26:29] Log: [EchoDot] Лог выгружен: https://api.github.com/repos/sevik1978/EchoDot-config/contents/logs/last.log
+[22:26:35] Log: [TD] rocket equip
+[22:26:45] Log: [TD] fps avg=55 min=0 max=61 frames=1644
+[22:26:48] Log: [TD] rocket equip
+[22:26:51] Log: [TD] rocket equip
+[22:26:53] Log: [TD] rocket equip
+[22:27:00] Log: [TD] rocket equip
+[22:27:15] Log: [TD] fps avg=60 min=59 max=61 frames=1803
+[22:27:16] Log: [TD] rocket equip
+[22:27:23] Log: [TD] rocket equip
+[22:27:24] Log: [TD] rocket equip

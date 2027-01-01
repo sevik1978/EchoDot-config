@@ -18,3 +18,21 @@
 [22:27:16] Log: [TD] rocket equip
 [22:27:23] Log: [TD] rocket equip
 [22:27:24] Log: [TD] rocket equip
+[22:27:31] Log: [EchoDot] Лог выгружен: https://api.github.com/repos/sevik1978/EchoDot-config/contents/logs/samsung_sm_s928b_28a6602d.log
+[22:27:32] Log: [EchoDot] Лог выгружен: https://api.github.com/repos/sevik1978/EchoDot-config/contents/logs/last.log
+[22:27:33] Log: [TD] rocket equip
+[22:27:36] Log: [TD] pickup ShieldPickup by (local) r=1,61
+[22:27:36] Log: [EchoDot] Инвентарь: щиты 1, мины 0, ракеты 0, резинки 0, динамит 0, глаза 0
+[22:27:38] Log: [TD] pickup Eye by (local) r=1,70
+[22:27:38] Log: [EchoDot] Инвентарь: щиты 1, мины 0, ракеты 0, резинки 0, динамит 0, глаза 1
+[22:27:38] Log: [TD] pickup eye -> inventory
+[22:27:39] Log: [EchoDot] Инвентарь: щиты 0, мины 0, ракеты 0, резинки 0, динамит 0, глаза 1
+[22:27:39] Log: [TD] use shield (local) r=1,70
+[22:27:39] Log: [TD] rocket equip
+[22:27:40] Log: [EchoDot] Карусель: щиты 0, мины 0, ракеты 0, резинки 0, динамит 0 -> иконок 1
+[22:27:45] Log: [TD] fps avg=60 min=30 max=61 frames=1802
+[22:28:11] Log: [TD] rocket equip
+[22:28:15] Log: [TD] fps avg=60 min=59 max=61 frames=1803
+[22:28:27] Log: [TD] pickup Bomb by (local) r=1,87
+[22:28:27] Log: [TD] bomb contact explode by (local) r=1,87
+[22:28:29] Log: [TD] rocket equip

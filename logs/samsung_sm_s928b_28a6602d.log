@@ -9,3 +9,7 @@
 [21:52:16] Log: [EchoDot] Инвентарь: щиты 0, мины 0, ракеты 0, резинки 0, динамит 0, глаза 0
 [21:52:16] Log: [EchoDot] Сеть не активна — играем локально.
 [21:52:16] Log: [TD] match start mode=1 style=0
+[21:52:28] Log: [EchoDot] Лог выгружен: https://api.github.com/repos/sevik1978/EchoDot-config/contents/logs/samsung_sm_s928b_28a6602d.log
+[21:52:29] Log: [EchoDot] Лог выгружен: https://api.github.com/repos/sevik1978/EchoDot-config/contents/logs/last.log
+[21:52:42] Log: [TD] fps avg=60 min=15 max=61 frames=1798
+[21:53:12] Log: [TD] fps avg=60 min=58 max=61 frames=1803

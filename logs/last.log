@@ -1,27 +1,4 @@
-=== EchoDot 1.0.7 | samsung SM-S928B | Android OS 17 / API-37 (CP2A.260605.016/S928BXXS6EZL1) | Unity 6000.7.1f1 ===
-[21:51:14] Log: [EchoDot] Лог-файл: /data/user/0/com.EchoDotStudio.EchoDot/files/echodot.log
-[21:51:14] Log: [EchoDot] Живой конфиг: URL = https://raw.githubusercontent.com/sevik1978/EchoDot-config/main/live-config.json
-[21:51:15] Log: [EchoDot] Живой конфиг загружен с сервера.
-[21:51:24] Log: [EchoDot] Лог выгружен: https://api.github.com/repos/sevik1978/EchoDot-config/contents/logs/samsung_sm_s928b_28a6602d.log
-[21:51:26] Log: [EchoDot] Лог выгружен: https://api.github.com/repos/sevik1978/EchoDot-config/contents/logs/last.log
-[21:51:42] Log: [TD] fps avg=55 min=0 max=61 frames=1645
-[21:52:12] Log: [TD] fps avg=60 min=59 max=61 frames=1803
-[21:52:16] Log: [EchoDot] Инвентарь: щиты 0, мины 0, ракеты 0, резинки 0, динамит 0, глаза 0
-[21:52:16] Log: [EchoDot] Сеть не активна — играем локально.
-[21:52:16] Log: [TD] match start mode=1 style=0
-[21:52:28] Log: [EchoDot] Лог выгружен: https://api.github.com/repos/sevik1978/EchoDot-config/contents/logs/samsung_sm_s928b_28a6602d.log
-[21:52:29] Log: [EchoDot] Лог выгружен: https://api.github.com/repos/sevik1978/EchoDot-config/contents/logs/last.log
-[21:52:42] Log: [TD] fps avg=60 min=15 max=61 frames=1798
-[21:53:12] Log: [TD] fps avg=60 min=58 max=61 frames=1803
-[21:53:31] Log: [EchoDot] Лог выгружен: https://api.github.com/repos/sevik1978/EchoDot-config/contents/logs/samsung_sm_s928b_28a6602d.log
-[21:53:33] Log: [EchoDot] Лог выгружен: https://api.github.com/repos/sevik1978/EchoDot-config/contents/logs/last.log
-[21:53:42] Log: [TD] fps avg=60 min=59 max=61 frames=1803
-[21:54:12] Log: [TD] fps avg=60 min=59 max=61 frames=1803
-[21:54:35] Log: [EchoDot] Лог выгружен: https://api.github.com/repos/sevik1978/EchoDot-config/contents/logs/samsung_sm_s928b_28a6602d.log
-[21:54:37] Log: [EchoDot] Лог выгружен: https://api.github.com/repos/sevik1978/EchoDot-config/contents/logs/last.log
-[21:54:42] Log: [TD] fps avg=60 min=59 max=61 frames=1803
-[21:55:12] Log: [TD] fps avg=60 min=59 max=61 frames=1803
-[21:55:38] Log: [EchoDot] Лог выгружен: https://api.github.com/repos/sevik1978/EchoDot-config/contents/logs/samsung_sm_s928b_28a6602d.log
-[21:55:40] Log: [EchoDot] Лог выгружен: https://api.github.com/repos/sevik1978/EchoDot-config/contents/logs/last.log
-[21:55:42] Log: [TD] fps avg=60 min=59 max=61 frames=1803
-[22:00:59] Log: [TD] fps avg=1 min=0 max=120 frames=296
+=== EchoDot 1.0.7 | Google sdk_gphone64_x86_64 | Android OS 15 / API-35 (AE3A.240806.043/12960925) | Unity 6000.7.1f1 ===
+[19:06:11] Log: [EchoDot] Лог-файл: /data/user/0/com.EchoDotStudio.EchoDot/files/echodot.log
+[19:06:13] Log: [EchoDot] Живой конфиг: URL = https://raw.githubusercontent.com/sevik1978/EchoDot-config/main/live-config.json
+[19:06:18] Log: [EchoDot] Живой конфиг загружен с сервера.

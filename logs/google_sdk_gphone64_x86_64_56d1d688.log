@@ -1,40 +1,4 @@
-=== EchoDot 1.0.1 | Google sdk_gphone64_x86_64 | Android OS 15 / API-35 (AE3A.240806.043/12960925) | Unity 6000.7.1f1 ===
-[13:13:18] Log: [EchoDot] Лог-файл: /data/user/0/com.EchoDotStudio.EchoDot/files/echodot.log
-[13:13:20] Log: [EchoDot] Живой конфиг: URL = https://raw.githubusercontent.com/sevik1978/EchoDot-config/main/live-config.json
-[13:13:24] Log: [EchoDot] Живой конфиг загружен с сервера.
-[13:13:30] Log: [EchoDot] Лог выгружен: https://api.github.com/repos/sevik1978/EchoDot-config/contents/logs/google_sdk_gphone64_x86_64_56d1d688.log
-[13:13:31] Log: [EchoDot] Лог выгружен: https://api.github.com/repos/sevik1978/EchoDot-config/contents/logs/last.log
-[13:13:46] Log: [EchoDot] Инвентарь: щиты 0, бомбы 0, ракеты 0, резинки 0, динамит 0
-[13:13:46] Log: [EchoDot] Сеть не активна — играем локально.
-[13:13:46] Log: [TD] match start mode=1 style=0
-[13:13:47] Log: [TD] fps avg=19 min=0 max=30 frames=575
-[13:14:17] Log: [TD] fps avg=28 min=5 max=30 frames=835
-[13:14:34] Log: [EchoDot] Лог выгружен: https://api.github.com/repos/sevik1978/EchoDot-config/contents/logs/google_sdk_gphone64_x86_64_56d1d688.log
-[13:14:35] Log: [EchoDot] Лог выгружен: https://api.github.com/repos/sevik1978/EchoDot-config/contents/logs/last.log
-[13:14:47] Log: [TD] fps avg=28 min=9 max=30 frames=848
-[13:15:17] Log: [TD] fps avg=22 min=9 max=30 frames=674
-[13:15:38] Log: [EchoDot] Лог выгружен: https://api.github.com/repos/sevik1978/EchoDot-config/contents/logs/google_sdk_gphone64_x86_64_56d1d688.log
-[13:15:39] Log: [EchoDot] Лог выгружен: https://api.github.com/repos/sevik1978/EchoDot-config/contents/logs/last.log
-[13:15:47] Log: [TD] fps avg=13 min=3 max=30 frames=376
-[13:16:17] Log: [TD] fps avg=7 min=3 max=15 frames=205
-[13:16:42] Log: [EchoDot] Лог выгружен: https://api.github.com/repos/sevik1978/EchoDot-config/contents/logs/google_sdk_gphone64_x86_64_56d1d688.log
-[13:16:44] Log: [EchoDot] Лог выгружен: https://api.github.com/repos/sevik1978/EchoDot-config/contents/logs/last.log
-[13:16:47] Log: [TD] fps avg=5 min=3 max=8 frames=154
-[13:17:17] Log: [TD] fps avg=4 min=2 max=8 frames=108
-[13:17:46] Log: [EchoDot] Лог выгружен: https://api.github.com/repos/sevik1978/EchoDot-config/contents/logs/google_sdk_gphone64_x86_64_56d1d688.log
-[13:17:47] Log: [TD] fps avg=5 min=2 max=12 frames=163
-[13:17:48] Log: [EchoDot] Лог выгружен: https://api.github.com/repos/sevik1978/EchoDot-config/contents/logs/last.log
-[13:18:17] Log: [TD] fps avg=4 min=2 max=9 frames=118
-[13:18:47] Log: [TD] fps avg=5 min=3 max=10 frames=150
-[13:18:50] Log: [EchoDot] Лог выгружен: https://api.github.com/repos/sevik1978/EchoDot-config/contents/logs/google_sdk_gphone64_x86_64_56d1d688.log
-[13:18:52] Log: [EchoDot] Лог выгружен: https://api.github.com/repos/sevik1978/EchoDot-config/contents/logs/last.log
-[13:19:18] Log: [TD] fps avg=6 min=3 max=10 frames=176
-[13:19:48] Log: [TD] fps avg=4 min=2 max=10 frames=106
-[13:19:54] Log: [EchoDot] Лог выгружен: https://api.github.com/repos/sevik1978/EchoDot-config/contents/logs/google_sdk_gphone64_x86_64_56d1d688.log
-[13:19:55] Log: [EchoDot] Лог выгружен: https://api.github.com/repos/sevik1978/EchoDot-config/contents/logs/last.log
-[13:20:18] Log: [TD] fps avg=7 min=4 max=10 frames=206
-[13:20:48] Log: [TD] fps avg=6 min=3 max=10 frames=169
-[13:20:58] Log: [EchoDot] Лог выгружен: https://api.github.com/repos/sevik1978/EchoDot-config/contents/logs/google_sdk_gphone64_x86_64_56d1d688.log
-[13:20:59] Log: [EchoDot] Лог выгружен: https://api.github.com/repos/sevik1978/EchoDot-config/contents/logs/last.log
-[13:21:18] Log: [TD] fps avg=6 min=3 max=10 frames=184
-[13:21:48] Log: [TD] fps avg=7 min=3 max=10 frames=216
+=== EchoDot 1.0.7 | Google sdk_gphone64_x86_64 | Android OS 15 / API-35 (AE3A.240806.043/12960925) | Unity 6000.7.1f1 ===
+[19:06:11] Log: [EchoDot] Лог-файл: /data/user/0/com.EchoDotStudio.EchoDot/files/echodot.log
+[19:06:13] Log: [EchoDot] Живой конфиг: URL = https://raw.githubusercontent.com/sevik1978/EchoDot-config/main/live-config.json
+[19:06:18] Log: [EchoDot] Живой конфиг загружен с сервера.

@@ -2,3 +2,10 @@
 [19:06:11] Log: [EchoDot] Лог-файл: /data/user/0/com.EchoDotStudio.EchoDot/files/echodot.log
 [19:06:13] Log: [EchoDot] Живой конфиг: URL = https://raw.githubusercontent.com/sevik1978/EchoDot-config/main/live-config.json
 [19:06:18] Log: [EchoDot] Живой конфиг загружен с сервера.
+[19:06:25] Log: [EchoDot] Лог выгружен: https://api.github.com/repos/sevik1978/EchoDot-config/contents/logs/google_sdk_gphone64_x86_64_56d1d688.log
+[19:06:26] Log: [EchoDot] Лог выгружен: https://api.github.com/repos/sevik1978/EchoDot-config/contents/logs/last.log
+[19:06:37] Log: [TD] fps avg=16 min=0 max=60 frames=478
+[19:06:38] Log: [EchoDot] Инвентарь: щиты 0, мины 0, ракеты 0, резинки 0, динамит 0, глаза 0
+[19:06:38] Log: [EchoDot] Сеть не активна — играем локально.
+[19:06:38] Log: [TD] match start mode=1 style=0
+[19:07:07] Log: [TD] fps avg=27 min=3 max=60 frames=823

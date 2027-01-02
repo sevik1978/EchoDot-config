@@ -1,10 +1,4 @@
-m/repos/sevik1978/EchoDot-config/contents/logs/last.log
-[19:06:37] Log: [TD] fps avg=16 min=0 max=60 frames=478
-[19:06:38] Log: [EchoDot] Инвентарь: щиты 0, мины 0, ракеты 0, резинки 0, динамит 0, глаза 0
-[19:06:38] Log: [EchoDot] Сеть не активна — играем локально.
-[19:06:38] Log: [TD] match start mode=1 style=0
-[19:07:07] Log: [TD] fps avg=27 min=3 max=60 frames=823
-[19:07:28] Log: [EchoDot] Лог выгружен: https://api.github.com/repos/sevik1978/EchoDot-config/contents/logs/google_sdk_gphone64_x86_64_56d1d688.log
+:07:28] Log: [EchoDot] Лог выгружен: https://api.github.com/repos/sevik1978/EchoDot-config/contents/logs/google_sdk_gphone64_x86_64_56d1d688.log
 [19:07:29] Log: [EchoDot] Лог выгружен: https://api.github.com/repos/sevik1978/EchoDot-config/contents/logs/last.log
 [19:07:37] Log: [TD] fps avg=29 min=10 max=60 frames=856
 [19:08:07] Log: [TD] fps avg=25 min=10 max=60 frames=765
@@ -3354,3 +3348,7 @@ m/repos/sevik1978/EchoDot-config/contents/logs/last.log
 [09:41:58] Log: [EchoDot] Лог выгружен: https://api.github.com/repos/sevik1978/EchoDot-config/contents/logs/last.log
 [09:42:12] Log: [TD] fps avg=6 min=4 max=8 frames=175
 [09:42:42] Log: [TD] fps avg=6 min=4 max=8 frames=180
+[09:43:02] Log: [EchoDot] Лог выгружен: https://api.github.com/repos/sevik1978/EchoDot-config/contents/logs/google_sdk_gphone64_x86_64_56d1d688.log
+[09:43:04] Log: [EchoDot] Лог выгружен: https://api.github.com/repos/sevik1978/EchoDot-config/contents/logs/last.log
+[09:43:12] Log: [TD] fps avg=6 min=4 max=8 frames=177
+[09:43:42] Log: [TD] fps avg=6 min=4 max=9 frames=182

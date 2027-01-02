@@ -46,3 +46,7 @@
 [13:42:27] Log: [EchoDot] Живой конфиг: URL = https://raw.githubusercontent.com/sevik1978/EchoDot-config/main/channels/test/live-config.json
 [13:42:30] Log: [EchoDot] adaptive quality: fps=0 level=0
 [13:42:31] Log: [EchoDot] Живой конфиг загружен с сервера.
+[13:42:37] Log: [EchoDot] Лог выгружен: https://api.github.com/repos/sevik1978/EchoDot-config/contents/logs/test/google_sdk_gphone64_x86_64_56d1d688.log
+[13:42:39] Log: [EchoDot] Лог выгружен: https://api.github.com/repos/sevik1978/EchoDot-config/contents/logs/test/last.log
+[13:42:51] Log: [TD] fps avg=10 min=0 max=60 frames=300
+[13:43:21] Log: [TD] fps avg=19 min=5 max=60 frames=579

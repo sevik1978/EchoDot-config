@@ -1,6 +1,4 @@
-=== EchoDot 1.0.7 | Google sdk_gphone64_x86_64 | Android OS 15 / API-35 (AE3A.240806.043/12960925) | Unity 6000.7.1f1 ===
-[19:06:11] Log: [EchoDot] Лог-файл: /data/user/0/com.EchoDotStudio.EchoDot/files/echodot.log
-[19:06:13] Log: [EchoDot] Живой конфиг: URL = https://raw.githubusercontent.com/sevik1978/EchoDot-config/main/live-config.json
+ot] Живой конфиг: URL = https://raw.githubusercontent.com/sevik1978/EchoDot-config/main/live-config.json
 [19:06:18] Log: [EchoDot] Живой конфиг загружен с сервера.
 [19:06:25] Log: [EchoDot] Лог выгружен: https://api.github.com/repos/sevik1978/EchoDot-config/contents/logs/google_sdk_gphone64_x86_64_56d1d688.log
 [19:06:26] Log: [EchoDot] Лог выгружен: https://api.github.com/repos/sevik1978/EchoDot-config/contents/logs/last.log
@@ -3351,3 +3349,7 @@
 [09:39:47] Log: [EchoDot] Лог выгружен: https://api.github.com/repos/sevik1978/EchoDot-config/contents/logs/last.log
 [09:40:12] Log: [TD] fps avg=6 min=4 max=8 frames=174
 [09:40:42] Log: [TD] fps avg=6 min=5 max=8 frames=178
+[09:40:50] Log: [EchoDot] Лог выгружен: https://api.github.com/repos/sevik1978/EchoDot-config/contents/logs/google_sdk_gphone64_x86_64_56d1d688.log
+[09:40:53] Log: [EchoDot] Лог выгружен: https://api.github.com/repos/sevik1978/EchoDot-config/contents/logs/last.log
+[09:41:12] Log: [TD] fps avg=6 min=5 max=8 frames=177
+[09:41:42] Log: [TD] fps avg=6 min=5 max=8 frames=178

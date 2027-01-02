@@ -1,8 +1,4 @@
-//api.github.com/repos/sevik1978/EchoDot-config/contents/logs/google_sdk_gphone64_x86_64_56d1d688.log
-[21:32:29] Log: [EchoDot] Лог выгружен: https://api.github.com/repos/sevik1978/EchoDot-config/contents/logs/last.log
-[21:32:35] Log: [TD] fps avg=6 min=5 max=8 frames=182
-[21:33:05] Log: [TD] fps avg=6 min=4 max=8 frames=181
-[21:33:32] Log: [EchoDot] Лог выгружен: https://api.github.com/repos/sevik1978/EchoDot-config/contents/logs/google_sdk_gphone64_x86_64_56d1d688.log
+ts/logs/google_sdk_gphone64_x86_64_56d1d688.log
 [21:33:34] Log: [EchoDot] Лог выгружен: https://api.github.com/repos/sevik1978/EchoDot-config/contents/logs/last.log
 [21:33:35] Log: [TD] fps avg=6 min=5 max=9 frames=185
 [21:34:05] Log: [TD] fps avg=6 min=5 max=8 frames=187
@@ -3356,3 +3352,8 @@
 [12:11:04] Log: [EchoDot] Лог выгружен: https://api.github.com/repos/sevik1978/EchoDot-config/contents/logs/last.log
 [12:11:09] Log: [TD] fps avg=6 min=4 max=8 frames=177
 [12:11:39] Log: [TD] fps avg=6 min=4 max=8 frames=178
+[12:12:08] Log: [EchoDot] Лог выгружен: https://api.github.com/repos/sevik1978/EchoDot-config/contents/logs/google_sdk_gphone64_x86_64_56d1d688.log
+[12:12:09] Log: [TD] fps avg=6 min=4 max=8 frames=180
+[12:12:10] Log: [EchoDot] Лог выгружен: https://api.github.com/repos/sevik1978/EchoDot-config/contents/logs/last.log
+[12:12:39] Log: [TD] fps avg=6 min=5 max=8 frames=179
+[12:13:10] Log: [TD] fps avg=6 min=4 max=8 frames=174

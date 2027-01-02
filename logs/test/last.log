@@ -1,0 +1,6 @@
+=== EchoDot 1.0.13 | Google sdk_gphone64_x86_64 | Android OS 15 / API-35 (AE3A.240806.043/12960925) | Unity 6000.7.1f1 ===
+[13:29:54] Log: [EchoDot] Лог-файл: /data/user/0/com.EchoDotStudio.EchoDotTest/files/echodot.log
+[13:29:56] Log: [EchoDot] ui cfg: joystickRadius=150 fireButtonSize=170 radarButtonSize=210 save: joystick=1 ping=1 item=1 canvas=(1080.00, 1920.00) screen=2400x1080 dpi=420
+[13:29:57] Log: [EchoDot] Живой конфиг: URL = https://raw.githubusercontent.com/sevik1978/EchoDot-config/main/channels/test/live-config.json
+[13:29:59] Log: [EchoDot] adaptive quality: fps=0 level=0
+[13:30:00] Log: [EchoDot] Живой конфиг загружен с сервера.
